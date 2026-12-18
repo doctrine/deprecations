@@ -199,8 +199,8 @@ DOCTRINE_DEPRECATIONS_DEDUPLICATION=false vendor/bin/phpunit
 Alternatively, you can use a bootstrap file to achieve the same effect:
 
 ```php
-// tests/bootstrap.php
 <?php
+// tests/bootstrap.php
 
 declare(strict_types=1);
 
